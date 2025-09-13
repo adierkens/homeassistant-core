@@ -50,6 +50,7 @@ FLOWS = {
         "aladdin_connect",
         "alarmdecoder",
         "alexa_devices",
+        "alphatrak",
         "altruist",
         "amberelectric",
         "ambient_network",
